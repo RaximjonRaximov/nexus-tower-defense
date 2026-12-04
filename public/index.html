@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NEXUS // Tower Defense</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>NEXUS<span>//TD</span></h1>
+    <div class="hud">
+      <div class="pill">💰 <b id="gold">0</b></div>
+      <div class="pill">❤️ <b id="lives">0</b></div>
+      <div class="pill">🌊 WAVE <b id="wave">0</b></div>
+      <div class="pill">⭐ <b id="score">0</b></div>
+    </div>
+    <div class="actions">
+      <select id="map-select"></select>
+      <button id="btn-wave" class="btn primary">▶ START WAVE</button>
+      <button id="btn-speed" class="btn">⏩ x1</button>
+      <button id="btn-board" class="btn">🏆 LEADERBOARD</button>
+    </div>
+  </header>
+
+  <main>
+    <aside id="shop">
+      <h3>TOWERS</h3>
+      <div id="tower-list"></div>
+      <h3>SELECTED</h3>
+      <div id="selected" class="card muted">Click a placed tower to upgrade or sell it.</div>
+      <p class="hint">Pick a tower, then click an empty tile. <kbd>1-4</kbd> select towers, <kbd>Space</kbd> starts a wave, <kbd>Esc</kbd> cancels.</p>
+    </aside>
+    <section id="stage">
+      <canvas id="game"></canvas>
+      <div id="banner" class="banner"></div>
+    </section>
+  </main>
+
+  <div id="modal" class="modal">
+    <div class="modal-card">
+      <h2 id="modal-title">LEADERBOARD</h2>
+      <div id="modal-body"></div>
+      <div id="submit-row" class="submit-row hidden">
+        <input id="player-name" maxlength="16" placeholder="Your callsign" />
+        <button id="btn-submit" class="btn primary">SUBMIT SCORE</button>
+      </div>
+      <div class="modal-actions">
+        <button id="btn-restart" class="btn">↻ NEW GAME</button>
+        <button id="btn-close" class="btn">CLOSE</button>
+      </div>
+    </div>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>

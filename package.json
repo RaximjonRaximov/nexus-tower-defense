@@ -1,0 +1,12 @@
+{
+  "name": "nexus-tower-defense",
+  "version": "1.0.0",
+  "description": "Neon Tower Defense game (HTML5 Canvas) with Node.js/Express leaderboard, map & wave API",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "dev": "node --watch server.js", "test": "node --test test/*.test.js" },
+  "keywords": ["tower-defense", "game", "canvas", "express", "leaderboard"],
+  "author": "Raximjon Raximov",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "dependencies": { "express": "^4.19.2", "cors": "^2.8.5" }
+}
